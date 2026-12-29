@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.cs text
+*.shader text
+*.cginc text
+*.csproj text
+*.meta text
+*.unity text
+*.asset text
+*.ps1 text eol=crlf
+*.jpg binary
+*.png binary
+*.hdr binary
+*.yt binary
+*.ytmesh binary
+# Preserve Unity-generated empty serialized values.
+*.asset whitespace=-blank-at-eol,-blank-at-eof
+*.unity whitespace=-blank-at-eol,-blank-at-eof
+*.meta whitespace=-blank-at-eol,-blank-at-eof
